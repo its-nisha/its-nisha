@@ -1,5 +1,5 @@
 # Hi, I'm Nisha Dileep
-I am a Melbourne-based **AI governance and evaluation practitioner** with 15+ years of enterprise experience leading quality engineering, release assurance, and multi-vendor delivery programmes. Alongside holding a Master of Artificial Intelligence from La Trobe University, I focus on **GenAI evaluation and cross-lingual bias**—designing repeatable test harnesses to measure whether large language models behave consistently, fairly, and safely across languages and prompts.
+I am a Melbourne-based **AI governance and evaluation practitioner** with 15+ years of enterprise experience leading quality engineering, release assurance, and multi-vendor delivery programmes. Alongside holding a Master of Artificial Intelligence from La Trobe University, I focus on **GenAI evaluation and cross-lingual bias**, designing repeatable test harnesses to measure whether large language models behave consistently, fairly, and safely across languages and prompts.
 
 ### Writing & Research
 - **Technical Blog:** [its-nisha.github.io/blogs](https://its-nisha.github.io/blogs/)
